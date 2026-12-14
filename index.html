@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Universe Studio: build your own solar system</title><meta name="description" content="Create 3D solar systems in your browser. Projects stay on your device."><link rel="icon" href="/favicon.svg"></head><body>
+<main class="page"><a href="/">Universe Studio</a><h1>Explore the solar system, then build your own</h1>
+<p>Universe Studio is a 3D sandbox with the Sun, eight planets and major moons, set against a real star catalog. No account, no payment.</p><a class="btn" href="/app">Launch Universe Studio</a>
+<div id="preview" class="view" aria-label="Interactive 3D preview. Drag to orbit, scroll or pinch to zoom."></div>
+<h2>What you can do</h2><ul><li>Add, edit, duplicate and delete stars, planets and moons.</li><li>Shape orbits with distance, period, tilt and eccentricity.</li><li>Keep several universes, and export or import them as JSON.</li></ul>
+<h2>Your data stays with you</h2><p>Projects are stored in this browser with IndexedDB and are never uploaded by the app. Clearing site data removes them, so export anything you want to keep. Devices do not sync. The hosting provider still receives ordinary web requests.</p>
+<h2>How it is built</h2><p>Vite, plain JavaScript and Three.js. Orbits are simplified Kepler ellipses for visualization: there is no gravity between bodies, and sizes and distances are not to scale.</p><h2>Credits</h2><p>Star and Milky Way data: d3-celestial (BSD). Earth image: three-globe. Moon image: three.js examples. Other surfaces are generated. Planet sizes and distances are compressed to fit the screen.</p></main>
+<footer class="page"><a href="/app">Open the studio</a> · <a href="https://github.com/codesbyaashu" rel="noreferrer">GitHub</a> · © <span id="year"></span> Aayush Maurya</footer>
+<script type="module" src="/src/landing.js"></script></body></html>
