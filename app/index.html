@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio · Universe Studio</title><meta name="description" content="Create and explore 3D solar systems."><link rel="icon" href="/favicon.svg"></head><body>
+<main class="studio"><div id="view" class="view"></div>
+<header class="bar top"><a href="/">Universe Studio</a><input id="name" aria-label="Universe name" maxlength="60"><button id="objects">Objects</button>
+<details class="menu"><summary class="btn">Menu</summary><div><select id="projects" aria-label="Open universe"></select><button id="new">New solar system</button><button id="save">Save</button><button id="copy">Duplicate</button><button id="export">Export file</button><label class="btn">Import file <input id="import" type="file" accept=".json"></label><button id="del" class="danger">Delete universe</button></div></details><span id="status" role="status"></span></header>
+<aside id="side" aria-label="Objects" hidden><div class="row"><button id="add-star">Add star</button><button id="add-planet">Add planet</button><button id="add-moon">Add moon</button></div><div id="tree"></div></aside>
+<aside id="props" aria-label="Edit object" hidden></aside>
+<footer class="bar bottom"><button id="play">Pause</button><label class="row">Speed <input id="speed" type="range" min="1" max="200" value="5"></label><span id="day">Day 0</span><button id="step">+1 day</button><button id="rewind">Restart</button><button id="home">Reset view</button></footer></main>
+<div id="toast" role="alert"></div><script type="module" src="/src/app.js"></script></body></html>
