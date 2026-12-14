@@ -1,0 +1,15 @@
+:root{color-scheme:dark;--bg:#070914;--panel:#10142a;--line:#293056;--ink:#e8ebfa;--mute:#9aa3c7;--accent:#8fe3d2;font:15px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}a{color:var(--accent)}
+button,select,input,.btn{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 10px;max-width:100%}
+button,.btn{cursor:pointer;text-decoration:none}button:hover,.btn:hover,[aria-pressed=true]{border-color:var(--accent)}:focus-visible{outline:2px solid var(--accent)}.danger{color:#ff9d9d}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+.view{position:relative;min-height:0;overflow:hidden}.view[data-error]:after{content:attr(data-error);position:absolute;inset:30% 10% auto;text-align:center;background:var(--panel);padding:12px}
+.studio{position:fixed;inset:0}.studio>.view{position:absolute;inset:0}
+.bar{position:absolute;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;z-index:2}.top{top:8px}.bottom{bottom:8px}#name{max-width:150px}#status{color:var(--mute)}.bar .row{margin:0;display:flex}.bar input[type=range]{width:110px}
+.menu{position:relative}.menu>div{position:absolute;display:grid;gap:6px;width:240px;left:-120px;background:var(--panel);padding:8px;border-radius:8px}
+aside{position:absolute;top:104px;bottom:100px;width:250px;overflow:auto;padding:10px;background:#0b0e1fe6;border-radius:8px;z-index:1}[hidden]{display:none!important}#side{left:8px}#props{right:8px}
+#tree{display:grid;gap:4px;margin-top:10px}#tree button{text-align:left}#tree .d1{margin-left:14px}#tree .d2{margin-left:28px}
+label{display:grid;gap:3px;margin-bottom:8px;color:var(--mute)}label input,label select{width:100%}.row{display:flex;flex-wrap:wrap;gap:6px}.bar label{margin:0}
+#toast:not(:empty){position:fixed;bottom:64px;left:5%;right:5%;background:var(--panel);border:1px solid var(--line);padding:8px 14px;border-radius:6px}
+.page{max-width:1000px;margin:auto;padding:24px}.page h1{font:400 clamp(2.4rem,7vw,4.5rem)/1.05 Georgia,serif;margin:24px 0 12px}.page .view{height:min(60vh,520px);margin:24px 0}.page p,.page li{max-width:65ch}
+@media(max-width:640px){aside{left:8px;right:8px;width:auto;top:auto;max-height:45%}}
